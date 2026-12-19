@@ -93,6 +93,7 @@ export function registerAuthRoutes(app: Hono<AppEnv>, _deps: AppDeps): void {
 
   // ---------- logout ----------
   app.post('/api/auth/logout', async (c) => {
+    // Await DB revocation so a successful logout response means the token is no longer valid.
     await revokeCurrentSession(c)
     clearSessionCookie(c)
     return c.json({ ok: true })

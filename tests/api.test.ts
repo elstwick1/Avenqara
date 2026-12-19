@@ -95,9 +95,12 @@ describe('authentication', () => {
     expect(c.cookie).toContain('avenqara_session=')
   })
 
-  it('logout revokes the session', async () => {
+  it('logout durably revokes the server-side session before responding', async () => {
     const c = await newLearner('logout@example.test')
+    const user = testEnv.db.get<{ id: string }>('SELECT id FROM users WHERE email = ?', 'logout@example.test')!
     await c.json('/api/auth/logout', { method: 'POST', body: {} })
+    const session = testEnv.db.get<{ revoked_at: string | null }>('SELECT revoked_at FROM sessions WHERE user_id = ? ORDER BY created_at DESC LIMIT 1', user.id)
+    expect(session?.revoked_at).toBeTruthy()
     c.cookie = ''
     const again = await c.json('/api/auth/me')
     expect(again.data.user).toBeNull()

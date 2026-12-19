@@ -1,6 +1,6 @@
 # AVENQARA — Implementation Status & Decisions
 
-**Version:** 0.2.0 (2026-12-19) · **Branch:** `feature/fullstack-mvp-2026-12-19` · **Deployed:** Worker `avenqara` on Cloudflare (`https://avenqara.sparkmind-support.workers.dev`)
+**Version:** 0.2.0 MVP baseline (2026-12-19) · **Main baseline SHA:** `b404b1e70ae4b81bc3f0c6a24074c60a4b7b7096` · **Deployed:** Worker `avenqara` on Cloudflare (`https://avenqara.sparkmind-support.workers.dev`) · **Current audit branch:** `audit-hardening-2026-12-20`
 
 ## 1. What was built
 
@@ -47,7 +47,7 @@ Other deviations:
 | Cloudflare deploy (Worker + assets + DO + secret) | COMPLETED AND VERIFIED |
 | Admin bootstrap + RBAC live check | COMPLETED AND VERIFIED |
 | GitHub push / PR | COMPLETED (see final report for SHA/PR URL) |
-| AI assistant (DeepSeek) | IMPLEMENTED, NOT YET VERIFIED (no key) |
+| AI assistant (provider-neutral adapter) | IMPLEMENTED, NOT YET VERIFIED (no key) |
 | Browser E2E / screen-reader QA | NOT STARTED (manual checklist in docs/TEST_REPORT.md) |
 | Verified Quran curriculum | BLOCKED — requires verified source + license + qualified educator reviewer |
 | Payments / membership | NOT STARTED — explicitly out of scope (payment disabled) |
@@ -80,3 +80,15 @@ Other deviations:
 4. Engage qualified educator + verify source/license for curriculum; then publish via admin with full provenance.
 5. Legal/privacy review (Indonesia) and brand clearance before any public marketing.
 6. Optional: migrate DO SQLite → D1 when account quota allows (schema already compatible).
+
+
+## 8. Security / AI audit branch update (2026-12-20)
+
+See [Security, AI, and Deployment Audit](SECURITY_AI_DEPLOYMENT_AUDIT_2026-12-20.md) for source-level findings and release gates.
+
+Changes on `audit-hardening-2026-12-20`:
+- Logout now awaits database session revocation before returning success; test added to assert persisted `revoked_at`.
+- AI route now blocks a conservative set of scripture/authority requests before provider invocation; pure helper tests cover restricted and ordinary memorization-planning questions.
+- Architecture docs and README project-status statement updated to distinguish deployed MVP from unvalidated release readiness.
+
+**Verification status:** Existing 45-test/typecheck/build report applies to the pre-audit baseline only. New tests and code changes have not yet been run locally/CI; do not claim the branch is verified until typecheck, build, and full tests pass. AI provider is still disabled without approved key. No production deploy performed from this branch.

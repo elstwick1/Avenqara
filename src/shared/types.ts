@@ -187,7 +187,7 @@ export interface ApiError {
 
 export interface AiStatus {
   available: boolean
-  provider: 'deepseek' | 'openai-compatible' | 'none'
+  provider: 'configured-compatible-endpoint' | 'none'
   model: string | null
 }
 

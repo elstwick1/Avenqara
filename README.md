@@ -4,7 +4,7 @@
 
 > **Brand status:** AVENQARA remains a working creative candidate. Trademark, company-name, domain, and social-handle clearance are not confirmed.
 >
-> **Project status:** Documentation and discovery. No product code, market validation, legal clearance, revenue, deployment, or efficacy result is implied.
+ > **Project status:** Full-stack MVP implemented and deployed on Cloudflare Workers (see `docs/IMPLEMENTATION_STATUS.md`). Product behavior, browser/accessibility QA, verified Quran curriculum, legal clearance, market validation, revenue, and learning efficacy remain unverified or pending.
 
 ## North Star
 Help learners start or restart Quran memorization, build sustainable practice, review what they have learned, and retain it over time through clear learning pathways, trustworthy references, practical tools, and qualified human oversight where required.
@@ -83,7 +83,7 @@ No execution schedule is committed yet. Each stage must produce evidence and an 
 
 **Live:** https://avenqara.sparkmind-support.workers.dev
 
-A full-stack learner product (Hono API + React SPA + SQLite-backed Durable Object on Cloudflare) implementing the P0 PRD scope: auth & guest demo, onboarding, weekly plan, practice sessions, murajaah scheduling, progress, privacy (export/delete/consent), content library with provenance, admin workspace (RBAC, publish gate, revisions, reports, audit), optional BYOK AI study assistant (disabled when no key).
+A full-stack learner product (Hono API + React SPA + SQLite-backed Durable Object on Cloudflare) implementing the P0 PRD scope: auth & guest demo, onboarding, weekly plan, practice sessions, murajaah scheduling, progress, privacy (export/delete/consent), content library with provenance, admin workspace (RBAC, publish gate, revisions, reports, audit), optional provider-neutral AI adapter (disabled; provider/model stack not selected).
 
 ### Run locally
 ```bash
@@ -98,7 +98,7 @@ npm run typecheck
 ```bash
 npx wrangler deploy
 npx wrangler secret put ADMIN_PASSWORD --name avenqara   # bootstrap admin (one-time)
-# optional: npx wrangler secret put AI_API_KEY --name avenqara   (DeepSeek: AI_MODEL=deepseek-flash)
+# AI endpoint/model/secret remain unset until a separate stack decision and explicit approval
 ```
 
 ### Key docs
