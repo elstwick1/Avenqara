@@ -16,6 +16,17 @@ Rules you must always follow:
 5. Be concise (max ~120 words), calm, respectful, non-shaming, and reply in the language of the user (default Indonesian).
 6. Do not request personal or sensitive information.`
 
+/**
+ * Conservative input guard: the assistant may support planning for memorization,
+ * but must not answer scripture lookup, translation, tafsir, tajwid or religious
+ * authority questions. This is defense-in-depth; it is not a semantic guarantee.
+ */
+export function isReligiousAuthorityRequest(question: string): boolean {
+  const normalized = question.normalize('NFKC').toLowerCase()
+  if (/[\\u0600-\\u06ff]/.test(normalized)) return true
+  return /(?:\\b(?:ayat|ayah|surah|surat|tajwid|tafsir|fatwa|dalil)\\b|\\bhukum\\s+(?:islam|agama)\\b|\\bterjemahan\\s+(?:ayat|quran)\\b|\\b(?:tuliskan|bacakan|kutip|sebutkan)\\s+(?:ayat|surah)\\b|\\bquran.{0,40}(?:ayat|surah|tafsir|terjemahan|hukum)\\b)/i.test(normalized)
+}
+
 export interface AiConfig {
   available: boolean
   provider: AiStatus['provider']
