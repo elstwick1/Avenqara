@@ -1,0 +1,38 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // AVENQARA — Cloudflare Worker + static assets + SQLite-backed Durable Object.
+  // Note: D1 was the first choice (docs/07, docs/08) but the account's free-plan
+  // D1 quota (10 databases) was already fully used, so relational state lives in
+  // a single SQLite-backed Durable Object (same SQL dialect, strong consistency,
+  // included in the Workers free plan). See docs/IMPLEMENTATION_STATUS.md.
+  "name": "avenqara",
+  "main": "src/server/index.ts",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist/client",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  },
+  "durable_objects": {
+    "bindings": [{ "name": "DB_DO", "class_name": "AvenqaraDB" }]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": ["AvenqaraDB"]
+    }
+  ],
+  "observability": { "enabled": true },
+  "vars": {
+    "APP_NAME": "AVENQARA",
+    "APP_ENV": "production",
+    "POLICY_VERSION": "2026-12-19-v1",
+    // DeepSeek official API (OpenAI-compatible). Verified 2026-12-19 against
+    // https://api-docs.deepseek.com/quick_start/pricing/ : `deepseek-flash`
+    // is served by DeepSeek-V4.1-Flash-1214; `deepseek-v4-pro` is V4-Pro-0813.
+    "AI_BASE_URL": "https://api.deepseek.com",
+    "AI_MODEL": "deepseek-flash",
+    // Venture owner account bootstrapped on first boot when ADMIN_PASSWORD secret is present.
+    "ADMIN_EMAIL": "sparkmind.support@gmail.com"
+  }
+}
