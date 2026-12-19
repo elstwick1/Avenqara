@@ -1,11 +1,10 @@
 import type { AiStatus } from '../../shared/types'
 
-// Server-side AI adapter (BYOK). OpenAI-compatible chat completions.
-// - API key is read only from a Worker secret (AI_API_KEY); never returned to the browser.
-// - No key configured => AI is disabled and the product works fully without it.
-// - The assistant is scoped to STUDY PLANNING / HABIT questions only. It is explicitly
-//   forbidden from producing Quran text, translations, ayah references, tajwid rulings or
-//   religious verdicts. It never presents itself as a religious authority.
+// Server-side provider-neutral AI adapter (BYOK). Uses a configurable chat-completions endpoint.
+// Vendor, model, orchestration, and hosting decisions are intentionally deferred to a separate stack ADR.
+// API key is read only from a Worker secret (AI_API_KEY); never returned to the browser.
+// No endpoint/model/key configured => AI is disabled and the product works fully without it.
+// Assistant scope is study planning / habits only; it must not provide Quran text, religious rulings, or act as authority.
 
 export const AI_SYSTEM_PROMPT = `You are the study-planning assistant inside AVENQARA, an app that helps adult learners plan and review memorization practice.
 Rules you must always follow:
@@ -40,8 +39,7 @@ export function getAiConfig(env: Env): AiConfig {
   const apiKey = (env.AI_API_KEY || '').trim()
   const model = (env.AI_MODEL || '').trim() || null
   const available = Boolean(baseUrl && apiKey && model)
-  let provider: AiStatus['provider'] = 'none'
-  if (available) provider = /deepseek\.com/i.test(baseUrl) ? 'deepseek' : 'openai-compatible'
+  const provider: AiStatus['provider'] = available ? 'configured-compatible-endpoint' : 'none'
   return { available, provider, model, baseUrl, apiKey }
 }
 
