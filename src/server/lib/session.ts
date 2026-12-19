@@ -59,14 +59,15 @@ export async function resolveSessionUser(c: Context<AppEnv>): Promise<UserRow | 
   return row ?? null
 }
 
-export function revokeCurrentSession(c: Context<AppEnv>): void {
+export async function revokeCurrentSession(c: Context<AppEnv>): Promise<void> {
   const token = getCookie(c, SESSION_COOKIE)
   if (!token) return
-  sha256Hex(token).then((hash) => {
-    try {
-      c.get('db').run('UPDATE sessions SET revoked_at = ? WHERE token_hash = ? AND revoked_at IS NULL', new Date().toISOString(), hash)
-    } catch {
-      // best effort — cookie is cleared regardless
-    }
-  })
+  const hash = await sha256Hex(token)
+  // Persist revocation before the logout response is sent. Do not swallow database
+  // failures: the caller must know logout did not complete server-side.
+  c.get('db').run(
+    'UPDATE sessions SET revoked_at = ? WHERE token_hash = ? AND revoked_at IS NULL',
+    new Date().toISOString(),
+    hash,
+  )
 }
