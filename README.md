@@ -4,7 +4,7 @@
 
 > **Brand status:** AVENQARA remains a working creative candidate. Trademark, company-name, domain, and social-handle clearance are not confirmed.
 >
-> **Project status:** Documentation and discovery. No product code, market validation, legal clearance, revenue, deployment, or efficacy result is implied.
+ > **Project status:** Full-stack MVP implemented and deployed on Cloudflare Workers (see `docs/IMPLEMENTATION_STATUS.md`). Product behavior, browser/accessibility QA, verified Quran curriculum, legal clearance, market validation, revenue, and learning efficacy remain unverified or pending.
 
 ## North Star
 Help learners start or restart Quran memorization, build sustainable practice, review what they have learned, and retain it over time through clear learning pathways, trustworthy references, practical tools, and qualified human oversight where required.
