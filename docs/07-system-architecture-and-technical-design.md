@@ -1,18 +1,18 @@
 # System Architecture and Technical Design
-**Status:** Proposed architecture · **Not deployed or approved for production**
+**Status:** Implemented MVP architecture · **Deployed to Cloudflare Workers; production-readiness gates remain open**
 
 ## 1. Architecture principles
 Minimize services and personal data; use deterministic learning logic; separate content from code; maintain source provenance; protect secrets; keep vendor lock-in low; make costs visible; design for deletion/export; no AI authority over Quran text or religious correctness.
 
 ## 2. Logical components
-- Web/PWA client: React + TypeScript + Vite (candidate).
-- Edge API: Cloudflare Workers with Hono and Zod (candidate).
-- Data: Cloudflare D1 for minimal structured state.
+- Web/PWA client: React + TypeScript + Vite; Workers Static Assets SPA deployed.
+- Edge API: Cloudflare Worker with Hono and Zod, routing `/api/*` to the Durable Object service.
+- Data: SQLite-backed Cloudflare Durable Object (`AvenqaraDB`, binding `DB_DO`). D1 was the preferred initial design but account quota was already at 10/10; DO uses compatible SQLite schema. Revisit D1 only when capacity and migration safeguards justify it.
 - Static assets: static hosting first; R2 only if storage needs justify it and budget is approved.
-- Authentication: defer until sync or protected features require it; compare options and current terms before choosing.
+- Authentication: implemented custom email/password auth with PBKDF2-SHA256 and opaque server-side sessions; review security, recovery and legal/privacy implications before public launch.
 - Content registry: reviewed content metadata, canonical source IDs, version, license, reviewer, publication state.
 - Analytics: minimal first-party events, consent and retention limits.
-- AI: excluded from MVP core; later optional assistive features only after risk assessment and BYOK/cost approval.
+- AI: optional server-side OpenAI-compatible adapter configured for DeepSeek (`deepseek-flash`); disabled without `AI_API_KEY`. Study-planning scope only, with system prompt and deterministic input guard. Provider live tests/output validation still pending; BYOK and explicit cost approval required.
 
 ## 3. Context and trust boundaries
 Client is untrusted. All private reads/writes pass through authenticated API and ownership checks. Admin content publishing is separate from learner access. External Quran sources are dependencies with independent licensing and availability. No client-side API secrets.
