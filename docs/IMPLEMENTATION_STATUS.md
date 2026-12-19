@@ -47,7 +47,7 @@ Other deviations:
 | Cloudflare deploy (Worker + assets + DO + secret) | COMPLETED AND VERIFIED |
 | Admin bootstrap + RBAC live check | COMPLETED AND VERIFIED |
 | GitHub push / PR | COMPLETED (see final report for SHA/PR URL) |
-| AI assistant (DeepSeek) | IMPLEMENTED, NOT YET VERIFIED (no key) |
+| AI assistant (provider-neutral adapter) | IMPLEMENTED, NOT YET VERIFIED (no key) |
 | Browser E2E / screen-reader QA | NOT STARTED (manual checklist in docs/TEST_REPORT.md) |
 | Verified Quran curriculum | BLOCKED — requires verified source + license + qualified educator reviewer |
 | Payments / membership | NOT STARTED — explicitly out of scope (payment disabled) |
