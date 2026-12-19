@@ -76,3 +76,6 @@ Research adult beginners, adult restarters, and busy adults first. This is a hyp
 **Documentation baseline → discovery → validation → learning IP and first offer → prototype → PRD approval → build decision.**
 
 No execution schedule is committed yet. Each stage must produce evidence and an explicit go/no-go decision.
+
+## Web MVP prototype
+A browser-only learning prototype is available in this repository's feature branch. See [MVP_README.md](MVP_README.md) for setup, safety boundaries, and production blockers; [MVP_ARCHITECTURE.md](MVP_ARCHITECTURE.md) records the implementation decisions and deviations from the venture architecture. The existing venture documentation remains preserved. The prototype is a development preview, not a production deployment.
