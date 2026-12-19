@@ -76,3 +76,35 @@ Research adult beginners, adult restarters, and busy adults first. This is a hyp
 **Documentation baseline → discovery → validation → learning IP and first offer → prototype → PRD approval → build decision.**
 
 No execution schedule is committed yet. Each stage must produce evidence and an explicit go/no-go decision.
+
+---
+
+## Product implementation (v0.2.0 — 2026-12-19)
+
+**Live:** https://avenqara.sparkmind-support.workers.dev
+
+A full-stack learner product (Hono API + React SPA + SQLite-backed Durable Object on Cloudflare) implementing the P0 PRD scope: auth & guest demo, onboarding, weekly plan, practice sessions, murajaah scheduling, progress, privacy (export/delete/consent), content library with provenance, admin workspace (RBAC, publish gate, revisions, reports, audit), optional BYOK AI study assistant (disabled when no key).
+
+### Run locally
+```bash
+npm install
+npm run build          # builds React SPA -> dist/client
+npm run dev            # wrangler dev on :3000 (uses .dev.vars)
+npm test               # 45 vitest tests (domain + API integration)
+npm run typecheck
+```
+
+### Deploy (BYOK, user's Cloudflare account)
+```bash
+npx wrangler deploy
+npx wrangler secret put ADMIN_PASSWORD --name avenqara   # bootstrap admin (one-time)
+# optional: npx wrangler secret put AI_API_KEY --name avenqara   (DeepSeek: AI_MODEL=deepseek-flash)
+```
+
+### Key docs
+- [Implementation status & decisions](docs/IMPLEMENTATION_STATUS.md) — incl. D1 → Durable Object SQLite deviation
+- [Test report](docs/TEST_REPORT.md)
+- [Traceability matrix](docs/TRACEABILITY.md)
+
+### Content integrity
+No Quran text, translation, ayah reference, tajwid ruling, or religious verdict is stored or generated. Published library items are general study-skills guides (editorial review, not educator review). Curriculum slots are placeholders blocked from publication until verified sources, license and a named educator reviewer exist. AI never produces scripture.
