@@ -83,7 +83,7 @@ No execution schedule is committed yet. Each stage must produce evidence and an 
 
 **Live:** https://avenqara.sparkmind-support.workers.dev
 
-A full-stack learner product (Hono API + React SPA + SQLite-backed Durable Object on Cloudflare) implementing the P0 PRD scope: auth & guest demo, onboarding, weekly plan, practice sessions, murajaah scheduling, progress, privacy (export/delete/consent), content library with provenance, admin workspace (RBAC, publish gate, revisions, reports, audit), optional BYOK AI study assistant (disabled when no key).
+A full-stack learner product (Hono API + React SPA + SQLite-backed Durable Object on Cloudflare) implementing the P0 PRD scope: auth & guest demo, onboarding, weekly plan, practice sessions, murajaah scheduling, progress, privacy (export/delete/consent), content library with provenance, admin workspace (RBAC, publish gate, revisions, reports, audit), optional provider-neutral AI adapter (disabled; provider/model stack not selected).
 
 ### Run locally
 ```bash
@@ -98,7 +98,7 @@ npm run typecheck
 ```bash
 npx wrangler deploy
 npx wrangler secret put ADMIN_PASSWORD --name avenqara   # bootstrap admin (one-time)
-# optional: npx wrangler secret put AI_API_KEY --name avenqara   (DeepSeek: AI_MODEL=deepseek-flash)
+# AI endpoint/model/secret remain unset until a separate stack decision and explicit approval
 ```
 
 ### Key docs
