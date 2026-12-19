@@ -22,8 +22,8 @@ AVENQARA is a functioning full-stack MVP with a strong set of basic safeguards a
 
 | ID | Priority | Finding | Risk / action |
 |---|---|---|---|
-| SEC-01 | High | `revokeCurrentSession()` starts SHA-256 + DB update asynchronously without being awaited by logout route. | Logout can return before revocation is durable; make revocation awaited and add a DB-level regression test. |
-| AI-01 | High | AI boundary is system-prompt-only; user input is passed directly and provider output is returned without deterministic safety validation. | Prompt injection or model drift could produce religious text/claims. Add conservative request screening, output policy checks, safe fallback/refusal, and tests. These are defense-in-depth, not a guarantee. |
+| SEC-01 | **Fixed in audit branch** | `revokeCurrentSession()` was async fire-and-forget. | Changed to awaited SHA-256 + DB write; regression test now asserts persisted `revoked_at`. Test suite still must be run. |
+| AI-01 | High / **partially hardened in audit branch** | AI boundary was system-prompt-only. | Added conservative deterministic input guard for Arabic-script, ayah/surah, tajwid, tafsir, fatwa and religious-authority requests, plus tests. Output-side safety validation and provider integration tests remain open; input guard is not a guarantee. |
 | AI-02 | High | No `AI_API_KEY` secret is configured; DeepSeek request/response behavior, timeout, provider errors, model availability, and output safety are not live verified. | Keep AI disabled until a key is explicitly approved and provider tests are done. Never put key in Git, client code, logs, or prompts. |
 | SEC-02 | Medium | Login rate-limit key includes normalized email, which is stored as a key in `rate_limits`. | Avoid persisting raw email in limiter keys; hash/opaque the identifier and add cleanup/retention coverage. |
 | SEC-03 | Medium | Logout clears cookie and revocation is best-effort; password change revokes other sessions but keeps current session. | Decide/document session lifecycle and test token revocation, expiry, account disable, password reset/change behavior. |
