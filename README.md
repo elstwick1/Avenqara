@@ -1,63 +1,78 @@
 # AVENQARA
 
-**A Quran memorization venture built around learning IP, learner outcomes, digital products, and an omnichannel ecosystem.**
+**A Quran memorization learning venture designed around reviewed learning IP, learner outcomes, digital products, and an omnichannel ecosystem.**
 
-> Working brand and strategy. AVENQARA is a creative candidate, not a confirmed trademark or legally cleared name. PDKI, WIPO, domain, company-name, and social-handle clearance remain pending.
+> **Brand status:** AVENQARA remains a working creative candidate. Trademark, company-name, domain, and social-handle clearance are not confirmed.
+>
+> **Project status:** Documentation and discovery. No product code, market validation, legal clearance, revenue, deployment, or efficacy result is implied.
 
 ## North Star
-
-Help people begin, progress through, and retain Quran memorization with a structured, compassionate, evidence-informed learning journey—supported by verified Quran resources, practical tools, technology, and qualified human guidance where needed.
+Help learners start or restart Quran memorization, build sustainable practice, review what they have learned, and retain it over time through clear learning pathways, trustworthy references, practical tools, and qualified human oversight where required.
 
 ## Venture thesis
+**Learning IP and curriculum → free education and audience → focused digital products → lightweight web/PWA → recurring membership where justified → educator/institution licensing → broader ecosystem.**
 
-**Proprietary Hifz learning IP → useful digital products → omnichannel distribution → freemium web/PWA → premium membership → institutional licensing → broader ecosystem.**
+Avenqara is not defined as one app, a tutoring service, or a content channel. Software is one possible delivery surface for a larger learning system and IP portfolio.
 
-Avenqara is not defined as one app, a tutoring service, or a content channel. The app is one delivery surface for a larger learning system and IP portfolio.
+## Master documentation system
 
-## Initial operating principles
+### A. Venture foundation
+- [00 — Venture Master Charter](docs/00-venture-master-charter.md)
+- [01 — Venture Operating Model](docs/01-venture-operating-model.md)
+- [Venture Strategy](docs/venture-strategy.md)
+- [Decision Register](docs/decision-register.md)
 
-- Rp0-first; Cloudflare/BYOK-first. No paid services, credits, actors, domains, or publishing without explicit approval.
-- Validate learner demand and outcomes before overbuilding.
-- Start web/PWA; avoid native-app expense until justified.
-- Avoid a human-intensive coaching business as the initial operating model.
-- Quran text, recitation references, and learning guidance must be verified; AI must never invent Quran text or act as an unquestioned tajwid authority.
-- Respect learner privacy; treat voice recordings and children's data as sensitive.
-- Build original authored expression and materials; do not claim copyright over the Quran or abstract learning methods.
-- Do not claim trademark clearance, market gaps, efficacy, or customer traction without evidence.
-- Keep production data changes behind backup and explicit approval.
+### B. Market, customer, and business
+- [02 — Market Research and Competitive Intelligence](docs/02-market-research-and-competitive-intelligence.md)
+- [03 — Business Model and Financial Framework](docs/03-business-model-and-financial-framework.md)
+- [Research and Validation](docs/research-validation.md)
+- [Customer Journey and UX](docs/customer-journey-ux.md)
+
+### C. Brand, learning IP, and portfolio
+- [04 — Brand Strategy and Governance](docs/04-brand-strategy-and-governance.md)
+- [05 — Product Portfolio and Offer Architecture](docs/05-product-portfolio-and-offer-architecture.md)
+- [Learning IP and Curriculum](docs/learning-ip-curriculum.md)
+- [09 — Learning Science and Curriculum Framework](docs/09-learning-science-and-curriculum-framework.md)
+
+### D. Product and technology
+- [06 — Product Requirements Document (PRD)](docs/06-prd-product-requirements.md)
+- [07 — System Architecture and Technical Design](docs/07-system-architecture-and-technical-design.md)
+- [08 — Data Model, API, and Integration Specification](docs/08-data-model-api-and-integration-spec.md)
+- [10 — UX, Information Architecture, and Design System](docs/10-ux-information-architecture-and-design-system.md)
+- [17 — PRD Template and Requirements Traceability](docs/17-prd-template-and-requirements-traceability.md)
+- [18 — Architecture Decision Records and Change Control](docs/18-architecture-decision-records-and-change-control.md)
+- [Technology Architecture (initial)](docs/technology-architecture.md)
+
+### E. Go-to-market and operations
+- [11 — Content, Editorial, and Distribution Strategy](docs/11-content-editorial-and-distribution-strategy.md)
+- [12 — Customer Support and Operations Playbook](docs/12-customer-support-and-operations-playbook.md)
+- [Products and Monetization (initial)](docs/products-monetization.md)
+- [Brand Governance (initial)](docs/brand-governance.md)
+- [Master Prompts](docs/master-prompts.md)
+
+### F. Trust, measurement, and delivery
+- [13 — Privacy, Security, Safeguarding, and Compliance](docs/13-privacy-security-safeguarding-and-compliance.md)
+- [14 — Metrics, Experimentation, and Quality Framework](docs/14-metrics-experimentation-and-quality-framework.md)
+- [15 — Risk Register and Contingency Plans](docs/15-risk-register-and-contingency-plans.md)
+- [16 — Roadmap, Stage Gates, and Delivery Plan](docs/16-roadmap-stage-gates-and-delivery-plan.md)
+- [Safety, Quality, and Privacy (initial)](docs/safety-quality-privacy.md)
+- [Roadmap and Execution (initial)](docs/roadmap-execution.md)
+
+## Non-negotiable operating constraints
+- Rp0-first; Cloudflare/BYOK-first. No paid resources, services, APIs, credits, actors, domains, ads, publishing, or contractors without explicit approval.
+- Validate learner demand and learning outcomes before overbuilding.
+- Start with web/PWA only if research supports it; native apps are not assumed.
+- Avoid a human-intensive coaching-first model.
+- Quran text, translations, recitation audio, and learning guidance require verified sources, rights checks, and qualified review.
+- AI must never generate Quran text or act as an unquestioned tajwid/religious authority.
+- Minimize personal data; no voice recording or child-directed features in the initial scope.
+- Production changes require backup and explicit approval.
+- Separate facts, hypotheses, proposals, and locked decisions.
 
 ## Initial audience hypothesis
+Research adult beginners, adult restarters, and busy adults first. This is a hypothesis to validate—not a confirmed target market. Children, families, teachers, pesantren, masjid, and institutions require separate research and safeguarding.
 
-Start research with **adult beginners and busy adults** who want to begin or restart memorization and need a realistic, repeatable routine. This is a hypothesis to validate, not a settled market fact. The long-term system can serve children, families, teachers, tahfiz programs, pesantren, masjid, and institutions.
+## Current stage
+**Documentation baseline → discovery → validation → learning IP and first offer → prototype → PRD approval → build decision.**
 
-## Revenue layers
-
-1. Free learning resources and content.
-2. Low-friction digital products: starter kit, planner, structured program, murajaah/retention toolkit, workbook, audio/video assets.
-3. Freemium web/PWA.
-4. Premium membership and advanced tools.
-5. Institutional licensing and teacher/school workspace.
-6. Carefully selected bundles, partnerships, affiliate or sponsorship offers when appropriate.
-
-## Success measures
-
-Measure more than downloads or streaks: activation, first memorized passage, consistent practice, recitation accuracy with verified feedback, learner confidence, review adherence, delayed recall/retention, completion, referrals, refund/support rate, and unit economics.
-
-## Documentation map
-
-- [Venture strategy](docs/venture-strategy.md)
-- [Research and validation](docs/research-validation.md)
-- [Learning IP and curriculum](docs/learning-ip-curriculum.md)
-- [Digital products and monetization](docs/products-monetization.md)
-- [Brand and naming governance](docs/brand-governance.md)
-- [Customer journey and UX](docs/customer-journey-ux.md)
-- [Content and distribution](docs/content-distribution.md)
-- [Technology architecture](docs/technology-architecture.md)
-- [Safety, quality, and privacy](docs/safety-quality-privacy.md)
-- [Roadmap and execution](docs/roadmap-execution.md)
-- [Master prompts for research/build agents](docs/master-prompts.md)
-- [Decision register](docs/decision-register.md)
-
-## Current status
-
-Strategy and product concepts are documented as hypotheses and design direction. No app implementation, verified customer research, trademark clearance, Quran-content licensing, or outcome validation is implied by this repository's initial documentation.
+No execution schedule is committed yet. Each stage must produce evidence and an explicit go/no-go decision.
