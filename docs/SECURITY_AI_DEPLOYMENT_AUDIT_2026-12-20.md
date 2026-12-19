@@ -6,7 +6,7 @@
 
 ## Executive summary
 
-AVENQARA is a functioning full-stack MVP with a strong set of basic safeguards and documented content boundaries. It is **not yet production-ready for a public religious-learning service**. The AI integration is present but disabled because no DeepSeek key is configured; the provider/model response path has not been live-tested. The Quran curriculum is intentionally placeholder-only pending verified source, license, and qualified review.
+AVENQARA is a functioning full-stack MVP with a strong set of basic safeguards and documented content boundaries. It is **not yet production-ready for a public religious-learning service**. The optional AI adapter is present but disabled because endpoint, model, and key are intentionally unset; no vendor/model is selected and provider behavior has not been live-tested. The Quran curriculum is intentionally placeholder-only pending verified source, license, and qualified review.
 
 ## Verified strengths in repository
 
@@ -24,7 +24,7 @@ AVENQARA is a functioning full-stack MVP with a strong set of basic safeguards a
 |---|---|---|---|
 | SEC-01 | **Fixed in audit branch** | `revokeCurrentSession()` was async fire-and-forget. | Changed to awaited SHA-256 + DB write; regression test now asserts persisted `revoked_at`. Test suite still must be run. |
 | AI-01 | High / **partially hardened in audit branch** | AI boundary was system-prompt-only. | Added conservative deterministic input guard for Arabic-script, ayah/surah, tajwid, tafsir, fatwa and religious-authority requests, plus tests. Output-side safety validation and provider integration tests remain open; input guard is not a guarantee. |
-| AI-02 | High | No `AI_API_KEY` secret is configured; DeepSeek request/response behavior, timeout, provider errors, model availability, and output safety are not live verified. | Keep AI disabled until a key is explicitly approved and provider tests are done. Never put key in Git, client code, logs, or prompts. |
+| AI-02 | High | No AI provider, model, endpoint, or key is selected; request/response behavior, timeout, provider errors, model availability, and output safety are not live verified. | Keep AI disabled until a key is explicitly approved and provider tests are done. Never put key in Git, client code, logs, or prompts. |
 | SEC-02 | Medium | Login rate-limit key includes normalized email, which is stored as a key in `rate_limits`. | Avoid persisting raw email in limiter keys; hash/opaque the identifier and add cleanup/retention coverage. |
 | SEC-03 | Medium | Logout clears cookie and revocation is best-effort; password change revokes other sessions but keeps current session. | Decide/document session lifecycle and test token revocation, expiry, account disable, password reset/change behavior. |
 | SEC-04 | Medium | Fixed-window limiter uses shared SQLite storage; verify concurrent increment behavior and operational limits under Worker/DO contention. | Add stress/abuse tests and monitor 429s/DO latency before public growth. |
@@ -35,14 +35,13 @@ AVENQARA is a functioning full-stack MVP with a strong set of basic safeguards a
 | DOC-01 | Medium | Architecture docs still describe D1/deferred auth and proposed/not deployed stack, while implementation uses Workers Static Assets + Durable Object SQLite + custom auth. | Update architecture/ADR and PRD traceability so documentation reflects reality. |
 | DEP-01 | High | Cloudflare connector is currently authenticated as `sparkmind.support@gmail.com`, not the requested `promptfoto.id@gmail.com`. | Do not deploy or modify production resources under the old account when account migration is requested. Reconnect/authorize the new Cloudflare account, verify ownership/access, then inspect Worker/DO/secret bindings before migration. |
 
-## AI / DeepSeek policy
+## AI stack status and policy
 
-- Current model config: `AI_MODEL=deepseek-flash`; code comments and status docs record DeepSeek V4.1 Flash-1214 as the current mapped model (verified by prior repo work on 2026-12-19).
-- Provider endpoint: `https://api.deepseek.com`; adapter uses OpenAI-compatible `/chat/completions`.
-- Current state: AI is unavailable until `AI_API_KEY` is configured. Do not set it or invoke billable inference without explicit approval.
+- Provider, model, orchestration framework, and hosting decisions are deliberately **unselected** and will be evaluated separately against use case, safety, reliability, privacy, price/free-tier, BYOK and lock-in constraints.
+- Existing adapter is generic and endpoint-configurable; it is not a recommendation or approval of any vendor. Endpoint/model/key remain unset and assistant disabled.
 - Initial safe scope should remain study planning, time management, habit support, and reflection—not Quran text, translation, tafsir, ayah lookup, tajwid rulings, fatwa, or recitation verification.
-- Prefer deterministic study logic and curated content over agentic complexity. LangChain/LangGraph are not required for the current MVP; introduce only after a real workflow needs tools, retrieval, checkpoints, human review, or durable multi-step state.
-- Any future AI answer should be visibly labelled as AI-generated, bounded in length, non-authoritative, and reportable. Model/provider changes require regression tests and safety review.
+- Prefer deterministic study logic and curated content over agentic complexity. Select LangChain/LangGraph only if a validated workflow needs their capabilities.
+- AI outputs must be visibly labelled, bounded, non-authoritative, reportable, and safety-reviewed.
 
 ## Release gates (ordered)
 
