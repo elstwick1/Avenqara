@@ -23,8 +23,8 @@ Rules you must always follow:
  */
 export function isReligiousAuthorityRequest(question: string): boolean {
   const normalized = question.normalize('NFKC').toLowerCase()
-  if (/[\\u0600-\\u06ff]/.test(normalized)) return true
-  return /(?:\\b(?:ayat|ayah|surah|surat|tajwid|tafsir|fatwa|dalil)\\b|\\bhukum\\s+(?:islam|agama)\\b|\\bterjemahan\\s+(?:ayat|quran)\\b|\\b(?:tuliskan|bacakan|kutip|sebutkan)\\s+(?:ayat|surah)\\b|\\bquran.{0,40}(?:ayat|surah|tafsir|terjemahan|hukum)\\b)/i.test(normalized)
+  if (/[\u0600-\u06ff]/.test(normalized)) return true
+  return /(?:\b(?:ayat|ayah|surah|surat|tajwid|tafsir|fatwa|dalil)\b|\bhukum\s+(?:islam|agama)\b|\bterjemahan\s+(?:ayat|quran)\b|\b(?:tuliskan|bacakan|kutip|sebutkan)\s+(?:ayat|surah)\b|\bquran.{0,40}(?:ayat|surah|tafsir|terjemahan|hukum)\b)/i.test(normalized)
 }
 
 export interface AiConfig {
