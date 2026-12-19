@@ -12,7 +12,7 @@ Minimize services and personal data; use deterministic learning logic; separate 
 - Authentication: implemented custom email/password auth with PBKDF2-SHA256 and opaque server-side sessions; review security, recovery and legal/privacy implications before public launch.
 - Content registry: reviewed content metadata, canonical source IDs, version, license, reviewer, publication state.
 - Analytics: minimal first-party events, consent and retention limits.
-- AI: optional server-side OpenAI-compatible adapter configured for DeepSeek (`deepseek-flash`); disabled without `AI_API_KEY`. Study-planning scope only, with system prompt and deterministic input guard. Provider live tests/output validation still pending; BYOK and explicit cost approval required.
+- AI: optional provider-neutral server-side adapter with configurable chat-completions endpoint; vendor, model, orchestration and hosting are not selected. Endpoint/model/key unset; disabled until separate stack decision and approval. Study-planning scope only; provider live tests/output validation pending.
 
 ## 3. Context and trust boundaries
 Client is untrusted. All private reads/writes pass through authenticated API and ownership checks. Admin content publishing is separate from learner access. External Quran sources are dependencies with independent licensing and availability. No client-side API secrets.
