@@ -15,14 +15,43 @@ Help learners start or restart Quran memorization, build sustainable practice, r
 Avenqara is not defined as one app, a tutoring service, or a content channel. Software is one possible delivery surface for a larger learning system and IP portfolio.
 
 ## Current source of truth
+- **[Master Documentation Index & Source-of-Truth Map](docs/INDEX.md)** — entry point to all canonical documentation, precedence rules, legacy doc classification.
+- **[Canonical Current Status](docs/CANONICAL-STATUS.md)** — single current-state truth page (venture / IP / product / application / trust), blockers and claim boundaries.
+- **[Document Dependency & Consistency Map](docs/DOCUMENT-DEPENDENCY-MAP.md)** — which documents depend on which; change-impact checks.
 - [Repository & IP-First Audit (2026-12-20)](docs/AVENQARA-REPOSITORY-IP-FIRST-AUDIT-2026-12-20.md) — reconciles the deployed application, documentation conflicts, IP maturity, blockers, and next priorities.
-- [IP-First Ecosystem & Asset Portfolio Charter](docs/IP-FIRST-ECOSYSTEM-ASSET-PORTFOLIO.md) — strategic venture architecture.\n- [Venture, Product & Application Boundary Architecture](docs/AVENQARA-VENTURE-PRODUCT-APPLICATION-BOUNDARIES.md) — governing separation of the venture, offers and software delivery systems.
+- [IP-First Ecosystem & Asset Portfolio Charter](docs/IP-FIRST-ECOSYSTEM-ASSET-PORTFOLIO.md) — strategic venture architecture.
+- [Venture, Product & Application Boundary Architecture](docs/AVENQARA-VENTURE-PRODUCT-APPLICATION-BOUNDARIES.md) — governing separation of the venture, offers and software delivery systems.
+- [Decision Register](docs/decision-register.md)
 - [Implementation Status](docs/IMPLEMENTATION_STATUS.md) — as-built product and operational limitations.
+
+## Documentation architecture (domains 00–16)
+| Domain | Folder | Start here |
+|---|---|---|
+| 00 Venture Foundation | `docs/00-venture-foundation/` | [Vision, Mission & Strategic Thesis](docs/00-venture-foundation/00-VF-01-vision-mission-identity-and-strategic-thesis.md) |
+| 01 Venture Governance | `docs/01-venture-governance/` | [Governance, Decision Rights & Delegation](docs/01-venture-governance/01-VG-01-governance-framework-decision-rights-and-delegation.md) |
+| 02 IP Portfolio | `docs/02-ip-portfolio/` | [IP Master Strategy, Architecture & Taxonomy](docs/02-ip-portfolio/02-IP-01-ip-master-strategy-architecture-and-taxonomy.md) |
+| 03 Learning IP Studio | `docs/03-learning-ip-studio/` | [Studio Charter, Framework & Curriculum Architecture](docs/03-learning-ip-studio/03-LIS-01-studio-charter-learning-framework-and-curriculum-architecture.md) |
+| 04 Research & Intelligence | `docs/04-research-intelligence/` | [Research Strategy, Segmentation & Opportunity](docs/04-research-intelligence/04-RI-01-research-strategy-segmentation-jobs-and-opportunity.md) |
+| 05 Product Portfolio | `docs/05-product-portfolio/` | [Product Portfolio Strategy & Prioritization](docs/05-product-portfolio/05-PP-01-product-portfolio-strategy-taxonomy-and-prioritization.md) |
+| 06 Brand | `docs/06-brand/` | [Brand Strategy, Architecture, Positioning & Voice](docs/06-brand/06-BR-01-brand-strategy-architecture-positioning-and-voice.md) |
+| 07 Distribution & Audience | `docs/07-distribution-audience/` | [Distribution Strategy, Channel Architecture & Editorial](docs/07-distribution-audience/07-DA-01-distribution-strategy-channel-architecture-and-editorial.md) |
+| 08 Commercialization | `docs/08-commercialization/` | [Business Model, Revenue, Offers & Pricing](docs/08-commercialization/08-CM-01-business-model-revenue-offers-and-pricing.md) |
+| 09 Finance & Economics | `docs/09-finance-economics/` | [Financial Operating Policy, Budget & Cash](docs/09-finance-economics/09-FE-01-financial-operating-policy-budget-cash-and-registers.md) |
+| 10 Venture Operations | `docs/10-venture-operations/` | [Operating Manual & Cadence](docs/10-venture-operations/10-VO-01-operating-manual-and-cadence.md) · [SOP Catalog](docs/10-venture-operations/10-VO-02-sop-catalog.md) |
+| 11 Application & Technology | `docs/11-application-technology/` | [Application Portfolio & Technology Decisions](docs/11-application-technology/11-AT-01-application-portfolio-architecture-and-technology-decisions.md) |
+| 12 Trust & Quality Compliance | `docs/12-trust-quality-compliance/` | [Trust & Quality Charter, Content Integrity, Public Claims](docs/12-trust-quality-compliance/12-TQ-01-trust-quality-charter-content-integrity-and-public-claims.md) |
+| 13 Performance Management | `docs/13-performance-management/` | [Venture Scorecard & KPI Dictionary](docs/13-performance-management/13-PM-01-venture-scorecard-kpi-dictionary-and-domain-scorecards.md) |
+| 14 Roadmaps & Stage Gates | `docs/14-roadmaps-stage-gates/` | [Domain Roadmaps](docs/14-roadmaps-stage-gates/14-RS-01-domain-roadmaps.md) · [Stage Gates G0–G7](docs/14-roadmaps-stage-gates/14-RS-02-stage-gates-g0-g7.md) |
+| 15 Operational Templates | `docs/15-operational-templates/` | TPL-01 … TPL-33 |
+| 16 Registers & Ledgers | `docs/16-registers-and-ledgers/` | REG-01 … REG-15 |
+
+Legacy root-level documents (`docs/00-` … `docs/18-`, `docs/AVENQARA-*`) are retained in place; their canonical/supporting status is classified in [docs/INDEX.md §6](docs/INDEX.md).
 
 ## Master documentation system
 
 ### A. Venture foundation
-- [00 — Venture Master Charter](docs/00-venture-master-charter.md)\n- [Venture, Product & Application Boundaries](docs/AVENQARA-VENTURE-PRODUCT-APPLICATION-BOUNDARIES.md)
+- [00 — Venture Master Charter](docs/00-venture-master-charter.md)
+- [Venture, Product & Application Boundaries](docs/AVENQARA-VENTURE-PRODUCT-APPLICATION-BOUNDARIES.md)
 - [01 — Venture Operating Model](docs/01-venture-operating-model.md)
 - [Venture Strategy](docs/venture-strategy.md)
 - [Decision Register](docs/decision-register.md)
@@ -92,6 +121,8 @@ Research adult beginners, adult restarters, and busy adults first. This is a hyp
 
 ## Current stage
 **Documentation baseline → discovery → validation → learning IP and first offer → prototype → PRD approval → build decision.**
+
+Current gate position: **G0 partial** — the venture operating system is documented (charter, boundaries, governance, IP lifecycle, research protocol, stage gates, registers, templates), but no operating cycle (weekly report / monthly review) has been recorded yet. G1 (asset & rights truth) has not passed. See [Stage Gates G0–G7](docs/14-roadmaps-stage-gates/14-RS-02-stage-gates-g0-g7.md) and [Canonical Status](docs/CANONICAL-STATUS.md).
 
 No execution schedule is committed yet. Each stage must produce evidence and an explicit go/no-go decision.
 

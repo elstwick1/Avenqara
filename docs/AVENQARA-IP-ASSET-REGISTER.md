@@ -1,7 +1,9 @@
 # AVENQARA — IP Asset Register
 
-**Version:** 0.1 · **Created:** 2026-12-20 · **Status:** Initial inventory; not legal proof of ownership  
-**Authority:** Read with `docs/IP-FIRST-ECOSYSTEM-ASSET-PORTFOLIO.md` and `docs/AVENQARA-REPOSITORY-IP-FIRST-AUDIT-2026-12-20.md`.
+**Version:** 0.2 · **Created:** 2026-12-20 · **Last reviewed:** 2026-12-20 · **Status:** Initial inventory; not legal proof of ownership  
+**Authority:** Read with `docs/IP-FIRST-ECOSYSTEM-ASSET-PORTFOLIO.md` and `docs/AVENQARA-REPOSITORY-IP-FIRST-AUDIT-2026-12-20.md`.  
+**Structured ledger:** `docs/16-registers-and-ledgers/16-REG-01-to-04-ip-evidence-registers.md` (REG-01 is the living ledger; this file is the narrative inventory).  
+**Canonical index:** `docs/INDEX.md` · **Lifecycle rules:** `docs/02-ip-portfolio/02-IP-02-ip-lifecycle-creation-documentation-and-version-control.md`
 
 ## 1. Register rules
 
@@ -59,3 +61,10 @@ One record per independently versioned asset or separable work. A repository pat
 ## 5. Claims policy
 
 Do not describe an asset as patented, registered, exclusive, legally protected, proven, educator-approved, validated or commercially successful unless the corresponding evidence and approval are attached to its record. This register is an operational control, not legal advice or a title certificate.
+
+## 6. Change history
+
+| Version | Date | Change |
+|---|---|---|
+| 0.1 | 2026-12-20 | Initial inventory |
+| 0.2 | 2026-12-20 | Linked to canonical documentation architecture (INDEX.md), structured ledger REG-01 and lifecycle doc 02-IP-02; register rules retained unchanged |
