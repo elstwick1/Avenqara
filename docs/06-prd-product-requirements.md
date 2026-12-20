@@ -1,5 +1,5 @@
 # Product Requirements Document (PRD) — Avenqara Learner Experience
-**Status:** Draft baseline for discovery · **Not approved for build** · **Version:** 0.1
+**Status:** Baseline requirements / as-built reconciliation required · **Version:** 0.2 · The initial learner application is already implemented; this PRD is not a prospective authorization to build or deploy.
 
 ## 1. Product vision
 A low-friction digital companion that helps a learner plan, practice, review, and reflect on Quran memorization with verified references and transparent human-review boundaries.
@@ -67,3 +67,7 @@ Which learner segment? Which source provider and license? Which curriculum model
 
 ## 12. Release gate
 No implementation until discovery findings, content source/rights, educator review, privacy assessment, acceptance tests, cost estimate, and explicit build approval are documented.
+
+
+## 13. Implementation reconciliation
+The initial product implementation exists and is documented in `docs/IMPLEMENTATION_STATUS.md`. This PRD must be maintained as a requirements baseline, not as a statement that the product has not been built. For every requirement, record one of: implemented and tested; implemented but not fully verified; partially implemented; deferred; rejected; or not applicable. The current implementation does not establish validated learning outcomes, verified Quran curriculum, legal readiness, or commercial demand. Do not authorize further feature work from this PRD alone.
