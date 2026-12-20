@@ -1,13 +1,13 @@
 # System Architecture and Technical Design
-**Status:** Proposed architecture · **Not deployed or approved for production**
+**Status:** As-built baseline with proposed future architecture · implementation is deployed; future changes require approval
 
 ## 1. Architecture principles
 Minimize services and personal data; use deterministic learning logic; separate content from code; maintain source provenance; protect secrets; keep vendor lock-in low; make costs visible; design for deletion/export; no AI authority over Quran text or religious correctness.
 
 ## 2. Logical components
-- Web/PWA client: React + TypeScript + Vite (candidate).
-- Edge API: Cloudflare Workers with Hono and Zod (candidate).
-- Data: Cloudflare D1 for minimal structured state.
+- Web client (as built): React + TypeScript + Vite SPA.
+- Edge API (as built): Cloudflare Workers with Hono and Zod.
+- Data (as built): SQLite-backed Cloudflare Durable Object `AvenqaraDB` via `DB_DO`. D1 was the original candidate but was unavailable under the account quota at implementation time. Reassess only against measured workload, recovery requirements, and approved cost.
 - Static assets: static hosting first; R2 only if storage needs justify it and budget is approved.
 - Authentication: defer until sync or protected features require it; compare options and current terms before choosing.
 - Content registry: reviewed content metadata, canonical source IDs, version, license, reviewer, publication state.
@@ -37,3 +37,7 @@ No vector database, agent framework, voice transcription, generative Quran conte
 
 ## 10. Production boundary
 No deploy, DNS changes, billing activation, data migration, destructive migration, or production data modification without backup and explicit approval.
+
+
+## 11. As-built implementation reference
+See `docs/IMPLEMENTATION_STATUS.md`, `docs/TEST_REPORT.md`, and `docs/TRACEABILITY.md` for the reported implementation, tests, and known gaps. This architecture document must not be read as evidence that all future logical components are implemented. The current single named Durable Object is an early-stage trade-off; backup/restore and scale behavior remain open risks.
