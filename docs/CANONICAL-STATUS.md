@@ -47,7 +47,7 @@ Every row carries an evidence label (§3 of `INDEX.md`). Nothing on this page is
 |---|---|---|---|
 | Codebase | Hono Worker API + React/Vite SPA in `src/`, `wrangler.jsonc` | FACT (repository) | repo |
 | Data store | SQLite-backed Durable Object `AvenqaraDB` (binding `DB_DO`); D1 not used | FACT (D-014) | `wrangler.jsonc` |
-| Deployment | Worker `avenqara` reported deployed at `https://avenqara.sparkmind-support.workers.dev` | OBSERVATION (per report, not re-verified in this pass) | `IMPLEMENTATION_STATUS.md` |
+| Deployment | Worker `avenqara` deployed to Owner account `promptfoto.id@gmail.com` on 2026-12-20 → `https://avenqara.promptfoto.workers.dev` (Version `e959dc50-8422-49d4-a905-2632170826d2`); legacy `avenqara.sparkmind-support.workers.dev` is the previous account's deployment | OBSERVATION (deploy output; HTTP /api/health OK; HTTPS handshake failure at check time) | `wrangler deploy` output; `decision-register.md` D-021 |
 | Automated tests | 45 Vitest tests reported passing (2026-12-19) | OBSERVATION (historical) | `TEST_REPORT.md` |
 | Browser / screen-reader / mobile QA | Not started | PENDING VALIDATION | `TEST_REPORT.md` |
 | Backup / restore drill | Not performed | BLOCKED (before material production reliance) | audit F-05 |
