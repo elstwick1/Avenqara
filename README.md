@@ -16,13 +16,13 @@ Avenqara is not defined as one app, a tutoring service, or a content channel. So
 
 ## Current source of truth
 - [Repository & IP-First Audit (2026-12-20)](docs/AVENQARA-REPOSITORY-IP-FIRST-AUDIT-2026-12-20.md) — reconciles the deployed application, documentation conflicts, IP maturity, blockers, and next priorities.
-- [IP-First Ecosystem & Asset Portfolio Charter](docs/IP-FIRST-ECOSYSTEM-ASSET-PORTFOLIO.md) — strategic venture architecture.
+- [IP-First Ecosystem & Asset Portfolio Charter](docs/IP-FIRST-ECOSYSTEM-ASSET-PORTFOLIO.md) — strategic venture architecture.\n- [Venture, Product & Application Boundary Architecture](docs/AVENQARA-VENTURE-PRODUCT-APPLICATION-BOUNDARIES.md) — governing separation of the venture, offers and software delivery systems.
 - [Implementation Status](docs/IMPLEMENTATION_STATUS.md) — as-built product and operational limitations.
 
 ## Master documentation system
 
 ### A. Venture foundation
-- [00 — Venture Master Charter](docs/00-venture-master-charter.md)
+- [00 — Venture Master Charter](docs/00-venture-master-charter.md)\n- [Venture, Product & Application Boundaries](docs/AVENQARA-VENTURE-PRODUCT-APPLICATION-BOUNDARIES.md)
 - [01 — Venture Operating Model](docs/01-venture-operating-model.md)
 - [Venture Strategy](docs/venture-strategy.md)
 - [Decision Register](docs/decision-register.md)
