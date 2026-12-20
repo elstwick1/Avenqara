@@ -56,7 +56,7 @@ These should be treated as source-of-truth defects, not cosmetic wording.
 2. **D1 versus Durable Object SQLite.** The current implementation uses a SQLite-backed Durable Object (`DB_DO`, class `AvenqaraDB`) because the D1 quota was full. Several architecture documents still list D1 as the selected implementation rather than a rejected/contingent option.
 3. **PRD not approved versus product already implemented.** The PRD says not approved for build and includes scope not fully implemented, while the app implements a substantial v0.2.0 scope. The PRD must distinguish original intent, implemented scope, deferred scope, and post-implementation change control.
 4. **Review intervals are not validated.** The app/report describes an interval ladder (default 1→3→7→14 days), while the learning framework correctly says no interval is endorsed. The product must label these as configurable product heuristics, not evidence-based or religiously authoritative guidance, pending validation.
-5. **AI stack documentation conflict.** `wrangler.jsonc` and `docs/IMPLEMENTATION_STATUS.md` retain DeepSeek-specific provider/model configuration and assertions. This conflicts with the venture's provider-neutral, no-DeepSeek direction. No AI key is reported as configured, so the adapter is described as disabled; remove provider-specific defaults and historical instructions from active recommendations. Do not configure or enable any paid provider without explicit approval.
+5. **AI stack documentation conflict.** `wrangler.jsonc` and `docs/IMPLEMENTATION_STATUS.md` retain provider-specific provider/model configuration and assertions. This conflicts with the venture's provider-neutral, no-the named provider direction. No AI key is reported as configured, so the adapter is described as disabled; remove provider-specific defaults and historical instructions from active recommendations. Do not configure or enable any paid provider without explicit approval.
 6. **Source/rights fields are not yet a full rights ledger.** Current content schema has source note, license, reviewer and review date, but it does not by itself prove authorship, permission, permitted territories/use, attribution, evidence link, contributor agreement, expiry, or rights holder. A publication gate with text fields is not a substitute for evidence.
 7. **Status and dates need a single convention.** Master documents carry different stages and historical assumptions. All canonical docs should identify last-reviewed date, owner, status, and source-of-truth precedence.
 
@@ -129,7 +129,7 @@ These should be treated as source-of-truth defects, not cosmetic wording.
 ### P0 — Correct the source of truth (now)
 - Publish this audit and a canonical current-state page.
 - Reconcile obsolete docs with deployed application and Durable Object architecture.
-- Remove DeepSeek-specific active configuration/recommendations; keep AI disabled.
+- Remove provider-specific active configuration/recommendations; keep AI disabled.
 - Separate existing software from unvalidated learning methodology and curriculum.
 - Freeze new feature scope pending validation and quality gates.
 
