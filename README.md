@@ -4,7 +4,7 @@
 
 > **Brand status:** AVENQARA remains a working creative candidate. Trademark, company-name, domain, and social-handle clearance are not confirmed.
 >
-> **Project status:** Documentation and discovery. No product code, market validation, legal clearance, revenue, deployment, or efficacy result is implied.
+> **Project status:** An existing learner web application is implemented and deployed; the venture, learning framework, curriculum, market demand, legal clearance, and commercial model remain at different unvalidated stages. See [Repository & IP-First Audit](docs/AVENQARA-REPOSITORY-IP-FIRST-AUDIT-2026-12-20.md) for the evidence-based current-state assessment.
 
 ## North Star
 Help learners start or restart Quran memorization, build sustainable practice, review what they have learned, and retain it over time through clear learning pathways, trustworthy references, practical tools, and qualified human oversight where required.
@@ -13,6 +13,11 @@ Help learners start or restart Quran memorization, build sustainable practice, r
 **Learning IP and curriculum → free education and audience → focused digital products → lightweight web/PWA → recurring membership where justified → educator/institution licensing → broader ecosystem.**
 
 Avenqara is not defined as one app, a tutoring service, or a content channel. Software is one possible delivery surface for a larger learning system and IP portfolio.
+
+## Current source of truth
+- [Repository & IP-First Audit (2026-12-20)](docs/AVENQARA-REPOSITORY-IP-FIRST-AUDIT-2026-12-20.md) — reconciles the deployed application, documentation conflicts, IP maturity, blockers, and next priorities.
+- [IP-First Ecosystem & Asset Portfolio Charter](docs/IP-FIRST-ECOSYSTEM-ASSET-PORTFOLIO.md) — strategic venture architecture.
+- [Implementation Status](docs/IMPLEMENTATION_STATUS.md) — as-built product and operational limitations.
 
 ## Master documentation system
 
