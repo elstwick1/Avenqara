@@ -15,6 +15,7 @@ Help learners start or restart Quran memorization, build sustainable practice, r
 Avenqara is not defined as one app, a tutoring service, or a content channel. Software is one possible delivery surface for a larger learning system and IP portfolio.
 
 ## Current source of truth
+- [Post-Build Verification & Execution Baseline](docs/AVENQARA-POST-BUILD-VERIFICATION.md) — current repository inspection, open conflicts, authorization boundaries, and safe next execution steps.
 - **[Master Documentation Index & Source-of-Truth Map](docs/INDEX.md)** — entry point to all canonical documentation, precedence rules, legacy doc classification.
 - **[Canonical Current Status](docs/CANONICAL-STATUS.md)** — single current-state truth page (venture / IP / product / application / trust), blockers and claim boundaries.
 - **[Document Dependency & Consistency Map](docs/DOCUMENT-DEPENDENCY-MAP.md)** — which documents depend on which; change-impact checks.
