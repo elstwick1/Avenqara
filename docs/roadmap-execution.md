@@ -1,10 +1,12 @@
 # Roadmap and Execution Plan
 
+**Current-state correction (2026-12-20):** A learner web application already exists and is deployed. This roadmap is therefore post-implementation: validate the venture and learning assets, reconcile requirements to the as-built system, remediate trust/operational gaps, and decide whether to maintain, simplify, pause, or extend the product. It is not a plan to start coding an MVP from zero.
+
 ## Phase 0 — Foundation (now)
 - Establish venture thesis, scope, brand governance, research plan, and decision register.
 - Conduct preliminary naming screening; official clearance still pending.
 - Set up source/license and educator-review process.
-- Keep repo documentation-only until user research and content requirements are clearer.
+- Treat the existing deployed learner application as a controlled delivery asset; do not expand feature scope until learner discovery, rights governance, curriculum review, backup/restore, and quality gates are addressed.
 
 **Exit gate:** strategy reviewed; scope and no-spend constraints confirmed; research instruments ready.
 
