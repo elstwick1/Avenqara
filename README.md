@@ -30,17 +30,23 @@ Avenqara is not defined as one app, a tutoring service, or a content channel. So
 - [IP Asset Register](docs/AVENQARA-IP-ASSET-REGISTER.md) — initial inventory, maturity and rights status for existing and planned assets.
 - [Content Rights & Provenance Governance](docs/AVENQARA-CONTENT-RIGHTS-PROVENANCE-GOVERNANCE.md) — source, license, contributor and release controls.
 - [Learner & Educator Discovery Plan](docs/AVENQARA-LEARNER-DISCOVERY-PLAN.md) — consent-based research before product expansion.
+- [Venture Governance & Decision Rights](docs/AVENQARA-VENTURE-GOVERNANCE-AND-DECISION-RIGHTS.md)
+- [Venture Organization & Responsibility Map](docs/AVENQARA-VENTURE-ORG-AND-RESPONSIBILITY-MAP.md)
+- [Operating Cadence & SOP Catalog](docs/AVENQARA-VENTURE-OPERATING-CADENCE-AND-SOP-CATALOG.md)
+- [Venture Portfolio & Stage-Gate Roadmap](docs/AVENQARA-VENTURE-PORTFOLIO-AND-STAGE-GATE-ROADMAP.md)
 
 ### B. Market, customer, and business
 - [02 — Market Research and Competitive Intelligence](docs/02-market-research-and-competitive-intelligence.md)
 - [03 — Business Model and Financial Framework](docs/03-business-model-and-financial-framework.md)
 - [Research and Validation](docs/research-validation.md)
+- [Research & Market Intelligence Operations](docs/AVENQARA-RESEARCH-AND-MARKET-INTELLIGENCE-OPERATIONS.md)
 - [Customer Journey and UX](docs/customer-journey-ux.md)
 
 ### C. Brand, learning IP, and portfolio
 - [04 — Brand Strategy and Governance](docs/04-brand-strategy-and-governance.md)
 - [05 — Product Portfolio and Offer Architecture](docs/05-product-portfolio-and-offer-architecture.md)
 - [Learning IP and Curriculum](docs/learning-ip-curriculum.md)
+- [Learning IP Studio Operating System](docs/AVENQARA-LEARNING-IP-STUDIO-OPERATING-SYSTEM.md)
 - [09 — Learning Science and Curriculum Framework](docs/09-learning-science-and-curriculum-framework.md)
 
 ### D. Product and technology
@@ -56,12 +62,15 @@ Avenqara is not defined as one app, a tutoring service, or a content channel. So
 - [11 — Content, Editorial, and Distribution Strategy](docs/11-content-editorial-and-distribution-strategy.md)
 - [12 — Customer Support and Operations Playbook](docs/12-customer-support-and-operations-playbook.md)
 - [Products and Monetization (initial)](docs/products-monetization.md)
+- [Distribution & Audience Operating System](docs/AVENQARA-DISTRIBUTION-AND-AUDIENCE-OPERATING-SYSTEM.md)
+- [Finance & Unit Economics Control](docs/AVENQARA-FINANCE-AND-UNIT-ECONOMICS-CONTROL.md)
 - [Brand Governance (initial)](docs/brand-governance.md)
 - [Master Prompts](docs/master-prompts.md)
 
 ### F. Trust, measurement, and delivery
 - [13 — Privacy, Security, Safeguarding, and Compliance](docs/13-privacy-security-safeguarding-and-compliance.md)
 - [14 — Metrics, Experimentation, and Quality Framework](docs/14-metrics-experimentation-and-quality-framework.md)
+- [Venture Scorecard & Metric Dictionary](docs/AVENQARA-VENTURE-SCORECARD-AND-METRIC-DICTIONARY.md)
 - [15 — Risk Register and Contingency Plans](docs/15-risk-register-and-contingency-plans.md)
 - [16 — Roadmap, Stage Gates, and Delivery Plan](docs/16-roadmap-stage-gates-and-delivery-plan.md)
 - [Safety, Quality, and Privacy (initial)](docs/safety-quality-privacy.md)
