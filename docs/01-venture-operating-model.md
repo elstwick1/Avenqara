@@ -30,3 +30,7 @@ The venture owner approves spending, public launch, legal commitments, productio
 
 ## Non-goals
 Do not optimize for vanity metrics, daily manual coaching, unbounded feature scope, or AI novelty detached from learner benefit.
+
+
+## Current-state correction (2026-12-20)
+The learner platform is already implemented and deployed as a controlled delivery asset; it is not merely a future capability. The learning IP studio, rights vault, validated curriculum, discovery evidence, first paid offer and institution channel remain at different design or validation stages. Do not describe planned capabilities as operating teams or completed assets. The IP asset register is the inventory source of truth; the repository audit defines current blockers.
