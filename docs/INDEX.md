@@ -167,3 +167,7 @@ These pre-date the domain restructure. They are **retained in place** (no path c
 | Version | Date | Change |
 |---|---|---|
 | 1.0 | 2026-12-20 | Initial canonical index, source-of-truth map and legacy classification |
+
+## 7. Execution verification records
+
+- [Post-Build Verification & Execution Baseline](AVENQARA-POST-BUILD-VERIFICATION.md) — repository-only inspection, material discrepancies, authorization boundaries, and prioritized safe execution backlog. This is not a live production or legal/security audit.
