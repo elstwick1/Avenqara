@@ -1,5 +1,5 @@
 # AVENQARA — Venture Master Charter
-**Status:** Master working charter · **Version:** 1.0 · **Stage:** Documentation and discovery, not execution
+**Status:** Master working charter · **Version:** 1.1 · **Stage:** Existing software baseline + venture discovery and IP validation
 
 ## 1. Mandate
 Avenqara is being designed as a Quran memorization learning venture. Its core asset is a carefully authored, reviewed, measurable learning system and its related products—not merely an app, media channel, tutoring service, or generic AI wrapper.
@@ -43,3 +43,7 @@ No build decision until: problem evidence exists; a segment is selected; a first
 
 ## 9. Current truth
 The repository contains planning documents. It does not establish market validation, legal clearance, efficacy, partnerships, revenue, product implementation, or deployment.
+
+
+## 10. Current-state addendum (2026-12-20)
+The repository contains an implemented React/Vite learner application, Hono Worker API, and SQLite-backed Durable Object deployment as documented in `docs/IMPLEMENTATION_STATUS.md`. The venture itself remains unvalidated: target segment, learning framework, curriculum, market demand, offer, brand clearance, rights ownership, legal readiness, and learning outcomes are not established. The application is an existing delivery asset; it does not prove the learning method or business model. Use `docs/AVENQARA-REPOSITORY-IP-FIRST-AUDIT-2026-12-20.md` as the current reconciliation record.
