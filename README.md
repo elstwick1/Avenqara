@@ -26,7 +26,10 @@ Avenqara is not defined as one app, a tutoring service, or a content channel. So
 - [01 — Venture Operating Model](docs/01-venture-operating-model.md)
 - [Venture Strategy](docs/venture-strategy.md)
 - [Decision Register](docs/decision-register.md)
-- [IP-First Ecosystem & Asset Portfolio Charter](docs/IP-FIRST-ECOSYSTEM-ASSET-PORTFOLIO.md) — venture-wide IP architecture, asset taxonomy, registry, lifecycle, governance, build stages and monetization.
+- [IP-First Ecosystem & Asset Portfolio Charter](docs/IP-FIRST-ECOSYSTEM-ASSET-PORTFOLIO.md) — venture-wide IP architecture, asset taxonomy, lifecycle and governance.
+- [IP Asset Register](docs/AVENQARA-IP-ASSET-REGISTER.md) — initial inventory, maturity and rights status for existing and planned assets.
+- [Content Rights & Provenance Governance](docs/AVENQARA-CONTENT-RIGHTS-PROVENANCE-GOVERNANCE.md) — source, license, contributor and release controls.
+- [Learner & Educator Discovery Plan](docs/AVENQARA-LEARNER-DISCOVERY-PLAN.md) — consent-based research before product expansion.
 
 ### B. Market, customer, and business
 - [02 — Market Research and Competitive Intelligence](docs/02-market-research-and-competitive-intelligence.md)
