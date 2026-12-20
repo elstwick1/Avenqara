@@ -13,7 +13,7 @@
 | D-009 | Digital starter kit as first paid offer | Candidate | Validate problem, content quality, willingness to pay |
 | D-010 | AI must not generate Quran text or replace qualified educator review | Safety rule | Core quality requirement |
 | D-011 | No audio collection in initial MVP by default | Proposed privacy guardrail | Reassess only with explicit purpose/consent |
-| D-012 | Repository initial content is documentation-only | Current state after initial commit | No product code or deployment implied |
+| D-012 | Repository initial content is documentation-only | Superseded | Existing full-stack application and deployment are documented in IMPLEMENTATION_STATUS.md |
 
 ## Decision update format
 - ID:
@@ -26,3 +26,8 @@
 - Risks / dependencies:
 - Approval required:
 - Review date:
+
+| D-013 | Existing learner web application is a delivery asset within the wider IP-first venture | Current fact (per implementation report) | Not evidence of market validation or learning efficacy; see repository audit |
+| D-014 | SQLite-backed Durable Object is the current data store; D1 is not the deployed database | Current implementation fact | D1 quota was reported full; see wrangler.jsonc and IMPLEMENTATION_STATUS.md |
+| D-015 | AVENQARA venture direction is IP-first and evidence-led; app is one delivery surface | Working strategic direction | Asset maturity, rights, learner value and commercial model must be validated |
+| D-016 | No new feature expansion until source-of-truth, rights, discovery and trust gates are addressed | Proposed operating gate | Revisit after audit actions and learner evidence |
