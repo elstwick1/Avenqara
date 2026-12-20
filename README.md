@@ -21,6 +21,7 @@ Avenqara is not defined as one app, a tutoring service, or a content channel. So
 - [01 — Venture Operating Model](docs/01-venture-operating-model.md)
 - [Venture Strategy](docs/venture-strategy.md)
 - [Decision Register](docs/decision-register.md)
+- [IP-First Ecosystem & Asset Portfolio Charter](docs/IP-FIRST-ECOSYSTEM-ASSET-PORTFOLIO.md) — venture-wide IP architecture, asset taxonomy, registry, lifecycle, governance, build stages and monetization.
 
 ### B. Market, customer, and business
 - [02 — Market Research and Competitive Intelligence](docs/02-market-research-and-competitive-intelligence.md)
@@ -98,7 +99,7 @@ npm run typecheck
 ```bash
 npx wrangler deploy
 npx wrangler secret put ADMIN_PASSWORD --name avenqara   # bootstrap admin (one-time)
-# optional: npx wrangler secret put AI_API_KEY --name avenqara   (DeepSeek: AI_MODEL=deepseek-flash)
+# optional AI_API_KEY and model configuration are provider-neutral; enable only after review and approval
 ```
 
 ### Key docs
