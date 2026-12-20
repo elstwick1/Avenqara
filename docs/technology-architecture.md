@@ -45,3 +45,7 @@ Rp0-first, Cloudflare/BYOK-first, no paid resources without explicit approval. P
 
 ## Architecture decision records
 Record each material decision with context, options, choice, tradeoffs, status, date, and approval. Do not treat proposed stack as deployed or validated.
+
+
+## As-built correction (2026-12-20)
+The current deployed application uses React/Vite, Cloudflare Workers/Hono, and SQLite-backed Durable Object storage through `DB_DO`/`AvenqaraDB`. D1 is an earlier architecture candidate, not the current deployed database. Authentication and learner workflows exist in the implementation. Refer to `docs/IMPLEMENTATION_STATUS.md` and `docs/07-system-architecture-and-technical-design.md` for the as-built baseline and known deviations. Do not deploy, migrate or alter production resources without backup and explicit approval.
